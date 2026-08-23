@@ -2558,7 +2558,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ESP32_30pin"
+		(property "Footprint" "ESP32_ DEVKIT_V1_Footprints:ESP32_30pin"
 			(at 143.51 59.055 0)
 			(effects
 				(font
@@ -3276,7 +3276,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "DHT11_Module.kicad_mod:DHT11_Module"
 			(at 76.2 90.17 0)
 			(effects
 				(font
