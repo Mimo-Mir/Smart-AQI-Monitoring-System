@@ -1616,6 +1616,163 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SSD1306-128x64_OLED:SSD1306"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Brd"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SSD1306"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "SSD1306:128x64OLED"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "SSD1306 OLED"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "SSD1306"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "SSD1306-128x64_OLED:SSD1306"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SSD1306_0_1"
+				(rectangle
+					(start -6.35 6.35)
+					(end 6.35 -6.35)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SSD1306_1_1"
+				(pin input line
+					(at -3.81 8.89 270)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -1.27 8.89 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 1.27 8.89 270)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 3.81 8.89 270)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:PWR_FLAG"
 			(power)
 			(pin_numbers
@@ -1719,6 +1876,12 @@
 		)
 	)
 	(junction
+		(at 184.15 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "087f12fe-50c2-4b6c-8135-925488c4c774")
+	)
+	(junction
 		(at 168.91 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1735,6 +1898,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60599779-acac-49a8-905b-66bbf9c5eef3")
+	)
+	(junction
+		(at 166.37 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60af88d8-b21f-4bbe-b941-8c8569d53394")
 	)
 	(junction
 		(at 127 100.33)
@@ -1771,10 +1940,6 @@
 		(uuid "1ded2658-b34b-4e7d-9382-427cd690e91d")
 	)
 	(no_connect
-		(at 157.48 77.47)
-		(uuid "279c3b2f-5623-460e-a397-17ae8316dfcc")
-	)
-	(no_connect
 		(at 157.48 95.25)
 		(uuid "2db0e8e2-b7b6-4168-a5a7-01c4be52dba5")
 	)
@@ -1789,10 +1954,6 @@
 	(no_connect
 		(at 157.48 90.17)
 		(uuid "5cb7e803-26d6-4774-8fdd-edfef2ef3690")
-	)
-	(no_connect
-		(at 157.48 69.85)
-		(uuid "61b9de48-89b7-454f-8f9c-4167ea562a01")
 	)
 	(no_connect
 		(at 129.54 97.79)
@@ -1858,6 +2019,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 133.35) (xy 198.12 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0355cb33-8e9d-400e-9529-a4f0db14df5a")
+	)
+	(wire
+		(pts
 			(xy 106.68 77.47) (xy 77.47 77.47)
 		)
 		(stroke
@@ -1885,6 +2056,16 @@
 			(type default)
 		)
 		(uuid "0ebcb15d-2da1-4d20-a3ae-9b884853f6bb")
+	)
+	(wire
+		(pts
+			(xy 184.15 100.33) (xy 212.09 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15d44280-98c8-455d-ba3b-fcbda3d4693e")
 	)
 	(wire
 		(pts
@@ -1928,6 +2109,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 116.84) (xy 184.15 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c8d9f16-877c-44ee-9fa9-6976c20e0e74")
+	)
+	(wire
+		(pts
 			(xy 83.82 97.79) (xy 83.82 92.71)
 		)
 		(stroke
@@ -1968,6 +2159,26 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 102.87) (xy 166.37 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "296513b8-e340-47b0-8ddd-241458066670")
+	)
+	(wire
+		(pts
+			(xy 184.15 116.84) (xy 184.15 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2981e953-ffba-43eb-92cd-7309c0df1d77")
+	)
+	(wire
+		(pts
 			(xy 123.19 92.71) (xy 123.19 49.53)
 		)
 		(stroke
@@ -1985,6 +2196,16 @@
 			(type default)
 		)
 		(uuid "33f5476b-6334-4903-bfe5-529e18ea5d83")
+	)
+	(wire
+		(pts
+			(xy 214.63 116.84) (xy 214.63 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34902cd8-b6c2-4f63-85db-d547cd905de4")
 	)
 	(wire
 		(pts
@@ -2048,6 +2269,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 77.47) (xy 180.34 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4159639e-0291-458d-a001-21fb16c2daf9")
+	)
+	(wire
+		(pts
 			(xy 58.42 72.39) (xy 73.66 72.39)
 		)
 		(stroke
@@ -2088,6 +2319,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 100.33) (xy 168.91 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a07277c-fd74-473d-9690-a3c3eeb63b9b")
+	)
+	(wire
+		(pts
 			(xy 128.27 87.63) (xy 128.27 118.11)
 		)
 		(stroke
@@ -2105,6 +2346,16 @@
 			(type default)
 		)
 		(uuid "4c7f807d-1790-4fb2-a6d3-5bb5deb8144e")
+	)
+	(wire
+		(pts
+			(xy 247.65 72.39) (xy 180.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51a705d3-97ad-4a72-b97d-e9100b4a4633")
 	)
 	(wire
 		(pts
@@ -2158,6 +2409,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 128.27) (xy 198.12 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ac13e42-0515-47a7-96bc-90a61245bde2")
+	)
+	(wire
+		(pts
 			(xy 121.92 68.58) (xy 106.68 68.58)
 		)
 		(stroke
@@ -2185,6 +2446,26 @@
 			(type default)
 		)
 		(uuid "7679ccd4-bacb-4853-bdfc-0f9f4824d04a")
+	)
+	(wire
+		(pts
+			(xy 157.48 69.85) (xy 226.06 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7da6e614-3bc0-43ff-822c-bd8a3fcac732")
+	)
+	(wire
+		(pts
+			(xy 209.55 139.7) (xy 226.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "858e61aa-453f-4e05-8ba2-bc3439658390")
 	)
 	(wire
 		(pts
@@ -2225,6 +2506,36 @@
 			(type default)
 		)
 		(uuid "924369e3-23c9-40c1-9b56-c994b3b7c943")
+	)
+	(wire
+		(pts
+			(xy 247.65 135.89) (xy 247.65 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "937d0182-a439-495a-b1d9-9f582323664a")
+	)
+	(wire
+		(pts
+			(xy 180.34 77.47) (xy 180.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95fa7234-499a-4c88-aba9-4d32b91cc6ad")
+	)
+	(wire
+		(pts
+			(xy 198.12 135.89) (xy 247.65 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99341556-6580-49a5-938e-15e8ddf6dd40")
 	)
 	(wire
 		(pts
@@ -2328,6 +2639,16 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 139.7) (xy 209.55 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a3c2e6-0534-4969-97d3-7cc560d1ac62")
+	)
+	(wire
+		(pts
 			(xy 217.17 81.28) (xy 217.17 100.33)
 		)
 		(stroke
@@ -2335,16 +2656,6 @@
 			(type default)
 		)
 		(uuid "b7a72904-a14d-4b21-b082-ca3125fc5fd0")
-	)
-	(wire
-		(pts
-			(xy 168.91 100.33) (xy 212.09 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8f88e9a-e6de-4838-86ae-8dbad7d00b43")
 	)
 	(wire
 		(pts
@@ -2398,6 +2709,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 130.81) (xy 220.98 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4ee93ce-206a-4733-8fb0-199404157a0d")
+	)
+	(wire
+		(pts
 			(xy 106.68 68.58) (xy 106.68 77.47)
 		)
 		(stroke
@@ -2405,6 +2726,16 @@
 			(type default)
 		)
 		(uuid "d8edab42-4347-4564-9d07-3c2cb3f33554")
+	)
+	(wire
+		(pts
+			(xy 220.98 130.81) (xy 198.12 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daf43941-a5ec-49b2-8a66-009c4250f940")
 	)
 	(wire
 		(pts
@@ -2425,6 +2756,16 @@
 			(type default)
 		)
 		(uuid "e336f694-9380-4913-bdca-fa8ff39beabf")
+	)
+	(wire
+		(pts
+			(xy 226.06 69.85) (xy 226.06 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99e6be8-56b9-4a3e-a62f-788dc370efd8")
 	)
 	(wire
 		(pts
@@ -3245,6 +3586,80 @@
 			(project "Smart AQI Monitoring System"
 				(path "/03398886-dd7c-42e8-a1d7-843920ca579a"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SSD1306-128x64_OLED:SSD1306")
+		(at 189.23 132.08 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f03540e0-18f8-4f33-a7f1-07330db6f5d8")
+		(property "Reference" "Brd1"
+			(at 189.23 120.65 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SSD1306"
+			(at 189.23 123.19 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Display:Adafruit_SSD1306"
+			(at 195.58 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "SSD1306 OLED"
+			(at 189.23 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "429dec4b-2ac3-4c97-a053-7be83b72a8b3")
+		)
+		(pin "1"
+			(uuid "eb997073-103f-4eb2-807a-e4f98854abb9")
+		)
+		(pin "2"
+			(uuid "5e729672-5b38-4e57-907b-e23d8611a686")
+		)
+		(pin "3"
+			(uuid "b1ee0010-bd28-4984-b58d-855a00b1a99b")
+		)
+		(instances
+			(project ""
+				(path "/03398886-dd7c-42e8-a1d7-843920ca579a"
+					(reference "Brd1")
 					(unit 1)
 				)
 			)
